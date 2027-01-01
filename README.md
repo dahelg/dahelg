@@ -1,6 +1,8 @@
-### Hi there, I'm Helge 👋
+![Helge Drews · Software & Automatisierung · Schnittstellen und eigene KI-Projekte](GitHub-README.png)
 
-I’m Helge, an AI Voice & Web Engineer working independently.
+Ich bin Helge Drews. Ich entwickle Websites und verbinde Anwendungen über Schnittstellen. Bei meinen KI-Projekten interessiert mich besonders, wie Menschen einen Vorschlag prüfen und korrigieren können, bevor eine Software ihn übernimmt.
+
+Webentwicklung und KI-Beratung · KI-Telefonie für Zahnarztpraxen · https://www.helgedrews.de
 
 ---
 
