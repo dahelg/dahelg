@@ -1,8 +1,8 @@
-![Helge Drews · Software & Automatisierung · Schnittstellen und eigene KI-Projekte](GitHub-README.png)
+![Helge Drews · Software & Automation · APIs and personal AI projects](GitHub-README.png)
 
-Ich bin Helge Drews. Ich entwickle Websites und verbinde Anwendungen über Schnittstellen. Bei meinen KI-Projekten interessiert mich besonders, wie Menschen einen Vorschlag prüfen und korrigieren können, bevor eine Software ihn übernimmt.
+I'm Helge Drews. I build websites and connect applications through APIs. In my AI projects, I focus on how people can review and correct suggestions before the software acts on them.
 
-Webentwicklung und KI-Beratung · KI-Telefonie für Zahnarztpraxen · https://www.helgedrews.de
+Web development and AI consulting · AI phone assistants for dental practices · https://www.helgedrews.de
 
 ---
 
